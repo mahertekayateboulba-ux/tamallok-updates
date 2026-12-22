@@ -1,6 +1,7 @@
 {
   "version": "1.2",
-  "windows_url": "https://github.com/mahertekayateboulba-ux/tamallok-updates/releases/download/untagged-00d15f8a0f27c60097fb/tamallokv1.2.exe",
-  "android_url": "https://github.com/mahertekayateboulba-ux/tamallok-updates/releases/download/untagged-00d15f8a0f27c60097fb/Tamallok-v1.2.apk",
-  "notes": " اضافه احتياجات خصوصية تحسين اداء جدول التشخيص - اضافة اعدادات طباعة العلاج"
+  "ota_version": 2,
+  "android_url": "https://github.com/mahertekayateboulba-ux/tamallok-updates/releases/download/1.2/Tamallok-v1.2.apk",
+  "windows_url": "https://github.com/mahertekayateboulba-ux/tamallok-updates/releases/download/1.2/tamallokv1.2.exe",
+  "notes": "تحديث 1.2: دعم تقييم ذوي الاحتياجات الخصوصية (20/20)، التحليل الآلي لنسب الإخفاق (80%)، قصاصات العلاج للكراس بخطوط القص، والمكتبة السحابية."
 }
